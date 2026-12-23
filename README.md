@@ -1,4 +1,4 @@
-### Toggle Switch Field for Nova 4
+### Toggle Switch Field for Nova 5
 
 ## Features:
  - Set custom color using hex color code
@@ -7,8 +7,10 @@
  - Toggle Switch in Detail to update value instead of icons. Default (true)
 
 ### Requirements
-- PHP 8.0 or higher
-- Nova 4
+- PHP 8.1 or higher
+- Nova 5
+
+This version requires Nova 5. Projects using Nova 4 should keep using a compatible older release.
 
 ## Installation
 
@@ -33,7 +35,7 @@ Add the field to Nova Resource
                 ->color('#3AB95A')
                 ->toggleAlign('center')
                 ->indexToggle(false)
-                ->detailToggle(false),
+                ->detailToggle(false)
                 ->formToggle(true),
         ];
     }
@@ -79,16 +81,6 @@ Add the field to Nova Resource
 <img src="screenshots/index.png" width="100"><br>
 <img src="screenshots/dark-index.png" width="100"><br>
 
-
-
-## Support:
-naif@naif.io
-
-https://naif.io
-
-Bug Tracker:
-
-https://github.com/naifalshaye/toggle-switch-field/issues
 
 ## License
 

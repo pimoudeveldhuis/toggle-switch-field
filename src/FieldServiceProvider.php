@@ -5,6 +5,7 @@ namespace PimOudeVeldhuis\ToggleSwitchField;
 use Illuminate\Support\ServiceProvider;
 use Laravel\Nova\Events\ServingNova;
 use Laravel\Nova\Http\Middleware\Authenticate;
+use Laravel\Nova\Http\Middleware\Authorize;
 use Laravel\Nova\Nova;
 use Illuminate\Support\Facades\Route;
 
@@ -38,21 +39,7 @@ class FieldServiceProvider extends ServiceProvider
             return;
         }
 
-    }
-
-    /**
-     * Register any application services.
-     *
-     * @return void
-     */
-    public function register()
-    {
-        if ($this->app->routesAreCached()) {
-            return;
-        }
-
-        Route::middleware(['nova'])
-            ->namespace('PimOudeVeldhuis\toggle-switch-field\Http\Controllers')
+        Route::middleware(['nova', Authenticate::class, Authorize::class])
             ->prefix('pimoudeveldhuis/toggle-switch-field')
             ->group(__DIR__.'/../routes/api.php');
     }

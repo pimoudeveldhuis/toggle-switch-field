@@ -1,9 +1,9 @@
 {
     "name": "pimoudeveldhuis/toggle-switch-field",
-    "description": "A Toggle Switch Field for Nova 4.",
+    "description": "A Toggle Switch Field for Nova 5.",
     "keywords": [
         "laravel",
-        "nova4",
+        "nova5",
         "field",
         "fields",
         "toggle",
@@ -13,6 +13,11 @@
     "homepage": "https://github.com/pimoudeveldhuis/toggle-switch-field",
     "license": "MIT",
     "authors": [
+        {
+            "name": "Pim Oude Veldhuis",
+            "email": "pim@ovsit.nl",
+            "homepage": "https://www.ovsit.nl"
+        },
         {
             "name": "Naif Alshaye",
             "email": "naif@naif.io",
@@ -26,8 +31,8 @@
         }
     ],
     "require": {
-        "php": "^7.3|^8.0",
-        "laravel/nova": "~4.0"
+        "php": "^8.1",
+        "laravel/nova": "^5.0"
     },
     "autoload": {
         "psr-4": {
